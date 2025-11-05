@@ -1,0 +1,17 @@
+# 敏感信息和密钥文件
+stored_tokens
+token
+*.token
+**/token
+**/tokens
+
+# 环境变量文件
+.env
+.env.local
+.env.*.local
+
+# 其他敏感文件
+*secret*
+*key*
+*password*
+

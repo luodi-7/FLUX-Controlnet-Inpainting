@@ -14,8 +14,11 @@ from diffusers.utils import (
     logging,
     scale_lora_layers,
     unscale_lora_layers,
+    BaseOutput,
 )
-from diffusers.models.controlnet import BaseOutput, zero_module
+
+from diffusers.models.controlnet import ControlNetConditioningEmbedding, zero_module
+
 from diffusers.models.embeddings import (
     CombinedTimestepGuidanceTextProjEmbeddings,
     CombinedTimestepTextProjEmbeddings,

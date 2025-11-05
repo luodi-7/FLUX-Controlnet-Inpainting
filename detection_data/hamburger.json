@@ -1,0 +1,32 @@
+{
+    "oss_path": "base_image/Eimages/hamburger.jpg",
+    "local_path": "/mnt/shared-storage-user/xueyingyi/move/lixueyan/shared/dilab/inpainting/FLUX-Controlnet-Inpainting/origin_image/hamburger.jpg",
+    "label": {
+        "Emotion Category": "",
+        "Emotion Intensity": "",
+        "Intention Category": "",
+        "Scene or Theme": [],
+        "Style Preference": "",
+        "Text Content Keywords": []
+    },
+    "detections": [
+        {
+            "bbox": [
+                4,
+                3,
+                81,
+                1043
+            ],
+            "text": "when you take a bite of a hamburger"
+        },
+        {
+            "bbox": [
+                498,
+                3,
+                519,
+                97
+            ],
+            "text": "http://p.com"
+        }
+    ]
+}

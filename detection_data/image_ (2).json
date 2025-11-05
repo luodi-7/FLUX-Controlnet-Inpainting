@@ -1,0 +1,23 @@
+{
+    "oss_path": "base_image/Eimages/image_ (2).jpg",
+    "local_path": "/mnt/shared-storage-user/xueyingyi/move/lixueyan/shared/dilab/inpainting/FLUX-Controlnet-Inpainting/origin_image/image_ (2).jpg",
+    "label": {
+        "Emotion Category": "",
+        "Emotion Intensity": "",
+        "Intention Category": "",
+        "Scene or Theme": [],
+        "Style Preference": "",
+        "Text Content Keywords": []
+    },
+    "detections": [
+        {
+            "bbox": [
+                163,
+                8,
+                193,
+                258
+            ],
+            "text": "they suspect nothing"
+        }
+    ]
+}

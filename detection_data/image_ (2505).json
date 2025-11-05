@@ -1,0 +1,32 @@
+{
+    "oss_path": "base_image/Eimages/image_ (2505).jpg",
+    "local_path": "/mnt/shared-storage-user/xueyingyi/move/lixueyan/shared/dilab/inpainting/FLUX-Controlnet-Inpainting/origin_image/image_ (2505).jpg",
+    "label": {
+        "Emotion Category": "",
+        "Emotion Intensity": "",
+        "Intention Category": "",
+        "Scene or Theme": [],
+        "Style Preference": "",
+        "Text Content Keywords": []
+    },
+    "detections": [
+        {
+            "bbox": [
+                2,
+                224,
+                94,
+                668
+            ],
+            "text": "hey asshole"
+        },
+        {
+            "bbox": [
+                461,
+                208,
+                548,
+                673
+            ],
+            "text": "it's me again!"
+        }
+    ]
+}
